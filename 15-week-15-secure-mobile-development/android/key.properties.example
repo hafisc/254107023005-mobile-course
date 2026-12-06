@@ -1,0 +1,8 @@
+# Salin menjadi android/key.properties (di-.gitignore, JANGAN di-commit).
+# storeFile relatif terhadap android/app/, atau path absolut di luar repo.
+# Simpan keystore + password juga di password manager: bila hilang, update
+# aplikasi di Play hanya bisa lewat permintaan reset upload key.
+storeFile=C:/Users/<kamu>/keys/catatan-beta-upload.jks
+storePassword=<isi sendiri>
+keyAlias=upload
+keyPassword=<isi sendiri>

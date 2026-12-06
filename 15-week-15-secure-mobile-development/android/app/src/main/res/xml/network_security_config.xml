@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Week 15 (SEC-002): kebijakan jaringan Android.
+  - Tanpa cleartext untuk domain mana pun.
+  - Hanya CA sistem yang dipercaya (CA buatan pengguna tidak diterima).
+  Catatan: konfigurasi ini berlaku untuk stack jaringan Android/Java (plugin native,
+  WebView). Klien HTTP Dart (dart:io) memakai trust store sendiri, jadi untuk
+  http/dio perlindungan TLS ada di kode (HTTPS-only + validasi sertifikat bawaan).
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>
